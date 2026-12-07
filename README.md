@@ -48,6 +48,9 @@ https://excalidraw.com/#json=A4hDE5km1nqXr4sIiegcF,431-UUV-MNyd-cru4_9oJg
 master notes
 https://excalidraw.com/#json=83eDNSDlphrp_BvGImdXu,nAVecJLBIf_WftBqSF-fNg
 
+this is my Field Ops notes and architecture
+https://excalidraw.com/#json=KWBT2uNwLSEyt1phZLM_W,wHZoSFpyDii33gjTjJ3mmg
+
 
 
 
